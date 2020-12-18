@@ -12,7 +12,12 @@ this class representing an improved DFS, and returning a list of Integer, each I
 represent one (and different) component in an directional un-connected graph.
 we will use this funcin the initialization of the pokemons trainers in the game, to be sure every agent covers another component in the graph, and that all the graph is reachable by the agents.
 
-Example of an unConnected graph:
+### Example of an unConnected graph:
 
 ![Capture](https://user-images.githubusercontent.com/72066777/101984287-08c13d00-3c89-11eb-9684-fa13e0869022.PNG)
+
+### picture from the game: 
+
+![unconnected Graph](https://user-images.githubusercontent.com/72066777/102651197-ca3ded80-4174-11eb-8ef9-a1a90555cf1a.PNG)
+
 
