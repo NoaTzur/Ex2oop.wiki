@@ -1,7 +1,7 @@
 You can find the main class of this game in: src -> gameClient -> Ex2
 In this class, you will see the main steps of moving the pokemons trainers.
 
-#### initialization of the pokemons trainers in the game Arena:
+### initialization of the pokemons trainers in the game Arena:
 1. creating a priority Queue and add all the pokemons to the queue.
 2. the queue will first polls the pokemon with the hieghst value. 
 3. iterate through all trainers in the game.
