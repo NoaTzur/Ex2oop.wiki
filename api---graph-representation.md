@@ -46,7 +46,7 @@ contains algorithms that work on directional weighted graph such as:
 - ``` clone ``` - generate a deep clone from a given graph to the current graph this class is pointing on.
 - ``` init ``` - initialized the class to operates on given graph (pointing to the given graph).
 - ``` isConnected ``` - return true if the graph is STRONGLY connected (1 component) and false otherwise.
- in this class we used the BFS algorithm:
+ in this class we used the ***BFS*** algorithm:
  takes an arbitrary source node, iterates through all the nodes
  that connected to it. to each node - if this node has not been visited yet - mark it as visited, put it 
  in a queue, and reduce a counter that initialize with the number of nodes in the graph, by one.
@@ -57,13 +57,12 @@ contains algorithms that work on directional weighted graph such as:
  we calls the BFS twice - once for the regular edges of the graph 
  and secondly on an reverseEdges structure that representing the edges of the graph after "reversing" the 
  arrows of the edge. if 3-->4 , in the reverse structure it will look like: 4-->3.
- more information you can find ***[here](https://www.geeksforgeeks.org/check-given-directed-graph- 
- strongly-connected-set-2-kosaraju-using-bfs/) ***.
+ more information you can find ***[here](https://www.geeksforgeeks.org/check-given-directed-graph-strongly-connected-set-2-kosaraju-using-bfs/)*** .
 
 - ``` shortestPathDist ``` - return the shortest path distance between src node and dest node, calculates 
  by the edges weights.
  this function is based on the Dijkstra algorithm:
- Dijkstra algorithm - at the beginning of the code, with foreach loop, we marks all nodes in the graph 
+ ***Dijkstra*** algorithm - at the beginning of the code, with foreach loop, we marks all nodes in the graph 
  with Tag = INFINITY. the Tag label will represent the distance from the src node. src node Tag ==0.
  we used a PriorityQueue as a min-Heap, that will sort the values by the Tag label(compareTo function is 
  added to the node_info class).
@@ -73,6 +72,7 @@ contains algorithms that work on directional weighted graph such as:
  to each node, we updates its parent (in HashMap that designated for it).
  When arriving to the dest node - return its Tag . its Tag will be the summary of the shortest distance 
  from src to dest thanks to the priority queue that poll the nodes that holds the smallest Tag(distance).
+ more about this algorithm in ***[this site](https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D_%D7%93%D7%99%D7%99%D7%A7%D7%A1%D7%98%D7%A8%D7%94)***
 
 - ``` shortestPath ``` - returns a list of node, representing the shortest path.
  This function uses the parent HashMap that the Dijkstra() function fills.
